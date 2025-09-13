@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://cplxauay56jjb"]
+
+[ext_resource type="Script" uid="uid://c02c0kh74ywel" path="res://scripts/main.gd" id="1_o5qli"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_o5qli")
+
+[node name="Board" type="GridContainer" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
